@@ -1,0 +1,66 @@
+.format-text {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+
+  &__form {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 90%;
+  }
+
+  &__area {
+    width: 90%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin: 3rem 0;
+  }
+
+  &__label {
+    font-size: 1.5rem;
+    text-align: center;
+    margin-bottom: 1rem;
+  }
+
+  &__group {
+    position: relative;
+    background-color: white;
+    border-radius: 1rem;
+    padding: 1rem 1rem;
+  }
+
+  &__input {
+    background-color: transparent;
+    width: 100%;
+    border: none;
+    resize: none;
+    outline: none;
+  }
+
+  &__button {
+    position: absolute;
+    right: 1rem;
+    top: 1rem;
+    color: white;
+
+    &--clear {
+      width: 90%;
+      height: 50px;
+      background-color: var(--secondary-color);
+      color: white;
+
+      &:hover {
+        scale: 1.01;
+      }
+
+      &:disabled {
+        scale: 1;
+      }
+    }
+  }
+}
